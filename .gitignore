@@ -1,0 +1,4 @@
+docker/.hf_token
+dataset/
+runs/
+__pycache__/
